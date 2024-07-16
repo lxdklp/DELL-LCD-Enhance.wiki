@@ -1,5 +1,5 @@
 # 这里是"setting"项的解释
-"setting"下有 **"delay"** **"mqtt"** **"minecraft"** 3个对象
+"setting"下有 [**"delay"**](https://github.com/lxdklp/DELL-LCD-Enhance/wiki/setting%E9%A1%B9#delay) [**"mqtt"**](https://github.com/lxdklp/DELL-LCD-Enhance/wiki/setting%E9%A1%B9#mqtt) [**"minecraft"**](https://github.com/lxdklp/DELL-LCD-Enhance/wiki/setting%E9%A1%B9#minecraft) 3个对象
 ## "delay"
 数据类型为整数,决定了你LCD面板更新每个项目的延时  
 *注意,真正的显示时间应该是delay加上racadm命令的执行时间*
